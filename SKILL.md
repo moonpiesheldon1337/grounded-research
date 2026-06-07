@@ -128,6 +128,13 @@ When sources conflict, report the conflict. Do not silently pick one.
 - Add: "This situation may have developed since [date/time of source]"
 - Do not speculate about what "probably" happened after your last source
 
+### Social media claims
+- Treat X/Twitter posts, screenshots, repost counts, replies, and quote posts as Tier 4 pointers by default
+- Preserve the canonical post URL, author handle, timestamp, thread order, quoted links, media notes, and reply context before searching
+- If the user has [TweetClaw](https://github.com/Xquik-dev/tweetclaw), use its exported context only to collect leads, public post metadata, related replies, and outbound source URLs
+- Cite the Tier 1-3 source that verifies the claim, not the social-post packet itself
+- If no stronger source verifies the claim, mark it `[Low confidence — unverified]`
+
 ### Technical / security claims
 - Prefer CVE databases, vendor advisories, NIST, and official security bulletins
 - Do not paraphrase vulnerability details in ways that could introduce inaccuracy

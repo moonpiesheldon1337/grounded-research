@@ -70,12 +70,19 @@ Do not cite these as the final source for any factual claim.
 - Personal blogs without clear authorship or credentials
 - SEO content farms, listicle aggregators
 - Unverified social media posts
+- X/Twitter posts, replies, quote posts, screenshots, and public engagement metrics
 - AI-generated content (including summaries produced by other AI tools)
 
 **How to use:**
 These can help you find the right search terms or point toward a Tier 1–3 source.
 Never cite them as the basis for a factual claim. If you found a lead from Tier 4
 and then verified it at Tier 1–2, cite Tier 1–2.
+
+For social-media leads, preserve the canonical post URL, author handle, timestamp,
+thread order, quoted links, media notes, and reply context. Tools such as
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw) can help assemble that lead
+packet from public X/Twitter context, but the packet remains Tier 4 until a
+stronger source verifies the claim.
 
 ---
 
